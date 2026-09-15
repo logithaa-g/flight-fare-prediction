@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd flight-prediction && npm install && npm run build",
+  "outputDirectory": "flight-prediction/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

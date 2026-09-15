@@ -1,0 +1,8 @@
+{
+  "name": "flight-fare-prediction-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix flight-prediction run dev",
+    "build": "npm --prefix flight-prediction run build"
+  }
+}
